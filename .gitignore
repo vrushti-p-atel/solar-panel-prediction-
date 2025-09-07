@@ -1,0 +1,9 @@
+# Ignore system and temp files
+AppData/
+.vscode/
+*.log
+*.tmp
+*.bak
+Thumbs.db
+solar_env/
+
